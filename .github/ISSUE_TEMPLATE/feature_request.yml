@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest an improvement for meeting-minutes.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 需求 / Need
+      description: What workflow problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案 / Proposed solution
+      description: Describe the behavior, template change, or workflow you want.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: 隐私影响 / Privacy impact
+      description: Note whether this may involve meeting content, personal data, customer data, or generated Word files.
+    validations:
+      required: false

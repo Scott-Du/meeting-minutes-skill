@@ -1,0 +1,4 @@
+interface:
+  display_name: "会议纪要整理"
+  short_description: "先确认 Markdown 内容，再按模板生成正式会议纪要"
+  default_prompt: "使用 $meeting-minutes 整理我上传的会议转写稿，先输出 Markdown 确认版。"
